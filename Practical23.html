@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="College Event Management Website">
+
+    <title>Campus Events | College Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Practical23.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#home">
+            Campus Events
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#events">Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#register">Register</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero Section -->
+<header class="hero-section text-center" id="home">
+
+    <div class="container">
+
+        <h1>Welcome to Campus Events</h1>
+
+        <p>
+            Discover, Participate and Celebrate
+            Your College Life!
+        </p>
+
+        <a href="#events" class="btn btn-warning btn-lg">
+            Explore Events
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- Events Section -->
+<main>
+
+<section class="container py-5" id="events">
+
+    <h2 class="text-center mb-4">Upcoming Events</h2>
+
+    <div class="row g-4">
+
+        <!-- Event 1 -->
+        <div class="col-md-4">
+
+            <article class="card event-card h-100">
+
+                <img src="images/cultural.jpg"
+                     class="card-img-top"
+                     alt="Students performing at a cultural event"
+                     loading="lazy">
+
+                <div class="card-body">
+
+                    <h3 class="card-title h5">Cultural Fest</h3>
+
+                    <p class="card-text">
+                        Enjoy music, dance and exciting
+                        cultural performances.
+                    </p>
+
+                    <a href="#register"
+                       class="btn btn-primary">
+                        Register
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Event 2 -->
+        <div class="col-md-4">
+
+            <article class="card event-card h-100">
+
+                <img src="images/technical.jpg"
+                     class="card-img-top"
+                     alt="Students participating in a technology event"
+                     loading="lazy">
+
+                <div class="card-body">
+
+                    <h3 class="card-title h5">Tech Fest</h3>
+
+                    <p class="card-text">
+                        Explore coding, innovation,
+                        robotics and technology.
+                    </p>
+
+                    <a href="#register"
+                       class="btn btn-primary">
+                        Register
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Event 3 -->
+        <div class="col-md-4">
+
+            <article class="card event-card h-100">
+
+                <img src="images/sports.jpg"
+                     class="card-img-top"
+                     alt="Students playing sports at college"
+                     loading="lazy">
+
+                <div class="card-body">
+
+                    <h3 class="card-title h5">Sports Day</h3>
+
+                    <p class="card-text">
+                        Participate in exciting sports
+                        and competitions.
+                    </p>
+
+                    <a href="#register"
+                       class="btn btn-primary">
+                        Register
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- About Section -->
+<section class="about-section py-5" id="about">
+
+    <div class="container text-center">
+
+        <h2>About Our College Events</h2>
+
+        <p>
+            Our college organizes cultural, technical
+            and sports events to encourage creativity,
+            teamwork and leadership among students.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Registration Form -->
+<section class="container py-5" id="register">
+
+    <h2 class="text-center mb-4">Event Registration</h2>
+
+    <form id="registrationForm" class="registration-form">
+
+        <div class="mb-3">
+
+            <label for="studentName" class="form-label">
+                Student Name
+            </label>
+
+            <input type="text"
+                   class="form-control"
+                   id="studentName"
+                   placeholder="Enter your name"
+                   required
+                   minlength="3">
+
+        </div>
+
+
+        <div class="mb-3">
+
+            <label for="studentEmail" class="form-label">
+                Email Address
+            </label>
+
+            <input type="email"
+                   class="form-control"
+                   id="studentEmail"
+                   placeholder="Enter your email"
+                   required>
+
+        </div>
+
+
+        <div class="mb-3">
+
+            <label for="eventChoice" class="form-label">
+                Select Event
+            </label>
+
+            <select class="form-select"
+                    id="eventChoice"
+                    required>
+
+                <option value="">Choose an event</option>
+
+                <option value="Cultural Fest">
+                    Cultural Fest
+                </option>
+
+                <option value="Tech Fest">
+                    Tech Fest
+                </option>
+
+                <option value="Sports Day">
+                    Sports Day
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button type="submit" class="btn btn-success">
+            Submit Registration
+        </button>
+
+        <p id="formMessage"
+           class="mt-3"
+           role="status"
+           aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+
+<!-- Contact Section -->
+<footer class="footer-section text-center py-4"
+        id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: events@example.com</p>
+
+    <p>Campus Events Management Team</p>
+
+    <p>&copy; 2026 Campus Events. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
