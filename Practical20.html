@@ -5,113 +5,148 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>College Website - Debugged Version</title>
+    <meta name="description" content="Explore upcoming college festivals, workshops and cultural events.">
+    <title>College Events | Event Hub</title>
 
     <link rel="stylesheet" href="Practical20.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header class="header">
-        <h1>ABC College</h1>
-        <p>Knowledge, Excellence and Innovation</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <h1>Event Hub</h1>
+
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#events">Events</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#media">Media</a>
+            </nav>
+        </div>
     </header>
 
-    <!-- Navigation -->
-    <nav class="navbar" aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#courses">Courses</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <main id="main">
 
-    <!-- Main Content -->
-    <main class="container" id="home">
-
-        <!-- About Section -->
-        <section id="about" class="about-section">
-
-            <h2>About Our College</h2>
-
-            <p>
-                ABC College provides quality education and
-                encourages students to develop technical,
-                academic and professional skills.
-            </p>
-
-            <img
-                src="https://placehold.co/800x300?text=ABC+College"
-                alt="Illustration representing ABC College"
-                class="college-image">
-
+        <section class="hero" id="home">
+            <div class="container">
+                <p class="tagline">College Life • Creativity • Celebration</p>
+                <h2>Experience the Excitement of Campus Events</h2>
+                <p>
+                    Discover cultural festivals, technical workshops,
+                    competitions and unforgettable campus moments.
+                </p>
+                <a class="btn" href="#events">Explore Events</a>
+            </div>
         </section>
 
-        <!-- Courses Section -->
-        <section id="courses" class="courses-section">
+        <section class="section container" id="events">
+            <h2 class="section-title">Upcoming Events</h2>
 
-            <h2>Our Courses</h2>
+            <div class="event-grid">
 
-            <div class="course-container">
-
-                <article class="course-card">
-                    <h3>Computer Science</h3>
-                    <p>Learn programming and computer technology.</p>
-                    <a href="#contact">Enquire Now</a>
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=75"
+                        alt="Audience enjoying a live college music festival"
+                        width="700"
+                        height="450"
+                        loading="lazy"
+                        decoding="async">
+                    <div class="card-content">
+                        <h3>Annual Cultural Fest</h3>
+                        <p>Enjoy music, dance, performances and exciting competitions.</p>
+                        <p class="event-date">Date: 15 January 2027</p>
+                    </div>
                 </article>
 
-                <article class="course-card">
-                    <h3>Information Technology</h3>
-                    <p>Explore software and information systems.</p>
-                    <a href="#contact">Enquire Now</a>
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=75"
+                        alt="Students attending a technology conference"
+                        width="700"
+                        height="450"
+                        loading="lazy"
+                        decoding="async">
+                    <div class="card-content">
+                        <h3>Tech Innovation Summit</h3>
+                        <p>Explore technology, coding, innovation and startup ideas.</p>
+                        <p class="event-date">Date: 22 January 2027</p>
+                    </div>
                 </article>
 
-                <article class="course-card">
-                    <h3>Business Studies</h3>
-                    <p>Learn management and business concepts.</p>
-                    <a href="#contact">Enquire Now</a>
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=700&q=75"
+                        alt="Students and friends sharing a meal at an event"
+                        width="700"
+                        height="450"
+                        loading="lazy"
+                        decoding="async">
+                    <div class="card-content">
+                        <h3>Food and Fun Carnival</h3>
+                        <p>Discover food stalls, games and fun activities with friends.</p>
+                        <p class="event-date">Date: 30 January 2027</p>
+                    </div>
                 </article>
 
             </div>
-
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section">
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Event Gallery</h2>
 
-            <h2>Contact Us</h2>
+                <div class="gallery-grid">
+                    <img
+                        src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=600&q=75"
+                        alt="Crowd at a live music performance"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        decoding="async">
 
-            <form action="#" method="get">
+                    <img
+                        src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=600&q=75"
+                        alt="People enjoying a college celebration"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        decoding="async">
 
-                <div class="form-group">
-                    <label for="studentName">Student Name</label>
-                    <input type="text"
-                           id="studentName"
-                           name="studentName"
-                           placeholder="Enter your name"
-                           required>
+                    <img
+                        src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=75"
+                        alt="Conference stage prepared for an event"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        decoding="async">
                 </div>
+            </div>
+        </section>
 
-                <div class="form-group">
-                    <label for="studentEmail">Email Address</label>
-                    <input type="email"
-                           id="studentEmail"
-                           name="studentEmail"
-                           placeholder="Enter your email"
-                           required>
-                </div>
+        <section class="section container" id="media">
+            <h2 class="section-title">Event Video</h2>
 
-                <button type="submit">Submit</button>
-
-            </form>
-
+            <div class="video-container">
+                <video controls preload="none"
+                    poster="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=75">
+                    <source
+                        src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                        type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </div>
+            <p class="media-note">
+                Sample video used to demonstrate optimized media loading.
+            </p>
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <p>&copy; 2027 Event Hub | College Event Portal</p>
     </footer>
 
 </body>
