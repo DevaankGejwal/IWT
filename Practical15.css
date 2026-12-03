@@ -1,0 +1,220 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Pseudo-element ::after */
+.header h1::after {
+    content: " ★";
+    color: gold;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #2563eb;
+    text-align: center;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Pseudo-class :hover */
+.navbar a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+/* Main Container */
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.profile-icon {
+    font-size: 55px;
+}
+
+.profile-card h2 {
+    color: #172554;
+    margin: 10px;
+}
+
+/* Pseudo-element ::before */
+.profile-card h2::before {
+    content: "👋 ";
+}
+
+.role {
+    color: #2563eb;
+    margin: 10px;
+}
+
+.description {
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* Button */
+.button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Pseudo-classes :hover and :active */
+.button:hover {
+    background-color: #172554;
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+/* Skills Section */
+.skills {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.skills h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+/* Pseudo-element ::after */
+.skills h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #2563eb;
+    margin-top: 8px;
+}
+
+.skills ul {
+    list-style: none;
+}
+
+/* Pseudo-class :first-child */
+.skills li:first-child {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Pseudo-class :nth-child() */
+.skills li:nth-child(odd) {
+    background-color: #dbeafe;
+}
+
+.skills li {
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+/* Contact Section */
+.contact {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+    color: #172554;
+}
+
+.contact label {
+    display: block;
+    margin-top: 12px;
+}
+
+.contact input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Pseudo-class :focus */
+.contact input:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+    background-color: #eff6ff;
+}
+
+/* Submit Button */
+.contact button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* Pseudo-class :hover */
+.contact button:hover {
+    background-color: #172554;
+}
+
+/* Pseudo-element ::first-letter */
+.description::first-letter {
+    font-size: 25px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Pseudo-element ::selection */
+::selection {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
