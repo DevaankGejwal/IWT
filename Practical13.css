@@ -1,150 +1,174 @@
 
-/* 1. Universal Selector */
+/* Universal Selector */
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-/* 2. Element Selector */
+/* Body Styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f4f8;
+    background-color: #f2f5f9;
     color: #333;
-    line-height: 1.6;
 }
 
-h2 {
-    color: darkblue;
-    text-align: center;
-    margin-bottom: 15px;
-}
-
-/* 3. Header Styling */
+/* Header */
 header {
     background-color: #173b70;
     color: white;
     text-align: center;
-    padding: 25px;
+
+    padding: 30px;
+    margin-bottom: 25px;
 }
 
-/* 4. ID Selector */
-#student {
-    background-color: white;
-    padding: 25px;
-    margin: 25px auto;
-    width: 85%;
-    border-radius: 10px;
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
 }
 
-/* 5. Class Selector */
-.profile {
+/* Section Heading */
+.section-title {
     text-align: center;
-    padding: 20px;
-    background-color: #e8f0fe;
-    border-radius: 8px;
+    margin: 30px 0;
+    color: #173b70;
 }
 
-.student-name {
-    color: #24558f;
-    font-size: 24px;
+/* Card Container */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
 }
 
-/* 6. Attribute Selector */
-input[type="email"] {
-    border: 2px solid blue;
-    background-color: #f5f9ff;
-}
+/* Product Card */
+.card {
+    width: 300px;
+    height: 390px;
 
-input[type="tel"] {
-    border: 2px solid green;
-}
-
-/* 7. Combined Selector */
-.about, .skills, .contact {
     background-color: white;
-    padding: 25px;
-    margin: 25px auto;
-    width: 85%;
+
+    border: 2px solid #ddd;
     border-radius: 10px;
+
+    margin: 10px;
+    padding: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s;
 }
 
-/* Descendant Selector */
-.about p {
-    color: #555;
-    font-size: 17px;
+/* Card Hover */
+.card:hover {
+    transform: translateY(-5px);
 }
 
-/* Child Selector */
-.skills > ul {
-    padding-left: 30px;
-}
-
-/* Group Selector */
-h1, h2, h3 {
-    font-family: Georgia, serif;
-}
-
-/* 8. Specificity Demonstration */
-p {
-    color: green;
-}
-
-.profile p {
-    color: blue;
-}
-
-#student .profile p {
-    color: red;
-}
-
-/* 9. Inheritance Demonstration */
-.contact {
-    font-family: Verdana, sans-serif;
-    color: purple;
-}
-
-/* Form Styling */
-label {
-    display: block;
-    margin-top: 12px;
-    font-weight: bold;
-}
-
-input {
+/* Product Image */
+.card img {
     width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border-radius: 5px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
 }
 
+/* Card Content */
+.card-content {
+    padding: 10px;
+}
+
+.card-content h3 {
+    color: #173b70;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.card-content h4 {
+    color: #13804a;
+    margin-bottom: 10px;
+}
+
+/* Service Card */
+.service-card {
+    width: 300px;
+    height: 220px;
+
+    background-color: #e5efff;
+
+    border: 2px solid #b8ccec;
+    border-radius: 10px;
+
+    padding: 25px;
+    margin: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: #173b70;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
 button {
-    background-color: #173b70;
+    background-color: #24558f;
     color: white;
-    border: none;
+
     padding: 10px 20px;
-    margin-top: 15px;
+
+    border: none;
+    border-radius: 5px;
+
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #3674b8;
+    background-color: #173b70;
 }
 
 /* Footer */
 footer {
     background-color: #173b70;
     color: white;
+
     text-align: center;
     padding: 20px;
+
+    margin-top: 30px;
 }
 
 /* Responsive Design */
 @media (max-width: 600px) {
-    #student,
-    .about,
-    .skills,
-    .contact {
+
+    main {
         width: 95%;
     }
+
+    .card,
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
 }
