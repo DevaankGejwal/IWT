@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap Student Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Practical18.css">
+</head>
+
+<body>
+
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Student Portal
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dashboard">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#notices">Notices</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#feedback">Feedback</a>
+                    </li>
+
+                </ul>
+
+                <button class="btn btn-light ms-lg-3 mt-2 mt-lg-0">
+                    Logout
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <header id="home" class="container-fluid welcome-section text-center py-5">
+
+        <h1 class="fw-bold text-primary">
+            Welcome, Student!
+        </h1>
+
+        <p class="lead text-muted">
+            Manage your academic activities from one place.
+        </p>
+
+        <button class="btn btn-primary">
+            Explore Dashboard
+        </button>
+
+    </header>
+
+    <main class="container my-5">
+
+        <!-- Dashboard Section -->
+        <section id="dashboard">
+
+            <h2 class="text-center mb-4">
+                Student Dashboard
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card portal-card shadow-sm h-100 text-center">
+                        <div class="card-body">
+
+                            <h2 class="text-primary">05</h2>
+
+                            <h5 class="card-title">
+                                Total Courses
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Courses enrolled this semester.
+                            </p>
+
+                            <button class="btn btn-outline-primary">
+                                View Courses
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card portal-card shadow-sm h-100 text-center">
+                        <div class="card-body">
+
+                            <h2 class="text-success">12</h2>
+
+                            <h5 class="card-title">
+                                Assignments
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Assignments completed.
+                            </p>
+
+                            <button class="btn btn-outline-success">
+                                View Tasks
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card portal-card shadow-sm h-100 text-center">
+                        <div class="card-body">
+
+                            <h2 class="text-warning">03</h2>
+
+                            <h5 class="card-title">
+                                Upcoming Exams
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Exams scheduled.
+                            </p>
+
+                            <button class="btn btn-outline-warning">
+                                Check Exams
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card portal-card shadow-sm h-100 text-center">
+                        <div class="card-body">
+
+                            <h2 class="text-danger">08</h2>
+
+                            <h5 class="card-title">
+                                Notifications
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                New college updates.
+                            </p>
+
+                            <button class="btn btn-outline-danger">
+                                View Notices
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="mt-5">
+
+            <h2 class="text-center mb-4">
+                My Courses
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">
+                                Core Subject
+                            </span>
+
+                            <h5 class="card-title">
+                                Computer Programming
+                            </h5>
+
+                            <p class="card-text">
+                                Learn programming concepts using C language.
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Open Course
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">
+                                Web Development
+                            </span>
+
+                            <h5 class="card-title">
+                                HTML and CSS
+                            </h5>
+
+                            <p class="card-text">
+                                Learn webpage development and styling.
+                            </p>
+
+                            <button class="btn btn-success">
+                                Open Course
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Notices Section -->
+        <section id="notices" class="mt-5">
+
+            <h2 class="text-center mb-4">
+                College Notices
+            </h2>
+
+            <div class="alert alert-primary">
+                <strong>Important:</strong>
+                Semester examination schedule has been updated.
+            </div>
+
+            <div class="alert alert-success">
+                <strong>Update:</strong>
+                Registration for the new semester is open.
+            </div>
+
+        </section>
+
+        <!-- Feedback Form -->
+        <section id="feedback" class="mt-5 feedback-section p-4 rounded">
+
+            <h2 class="text-center mb-4">
+                Student Feedback Form
+            </h2>
+
+            <form id="feedbackForm">
+
+                <div class="mb-3">
+
+                    <label for="studentName" class="form-label">
+                        Student Name
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           id="studentName"
+                           placeholder="Enter your name"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="studentEmail" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           class="form-control"
+                           id="studentEmail"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="courseSelect" class="form-label">
+                        Select Course
+                    </label>
+
+                    <select class="form-select" id="courseSelect" required>
+
+                        <option value="">Choose a course</option>
+                        <option>C Programming</option>
+                        <option>HTML and CSS</option>
+                        <option>Mathematics</option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label for="message" class="form-label">
+                        Your Feedback
+                    </label>
+
+                    <textarea class="form-control"
+                              id="message"
+                              rows="4"
+                              placeholder="Write your feedback"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit Feedback
+                </button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+                <p id="successMessage"
+                   class="text-success fw-bold mt-3"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+
+        <p class="mb-0">
+            © 2026 Student Portal. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Feedback Form JavaScript -->
+    <script>
+        const feedbackForm = document.getElementById("feedbackForm");
+
+        feedbackForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("successMessage").textContent =
+                "Thank you! Your feedback has been submitted successfully.";
+
+            feedbackForm.reset();
+        });
+    </script>
+
+</body>
+</html>
